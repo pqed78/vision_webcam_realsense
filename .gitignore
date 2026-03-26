@@ -1,0 +1,26 @@
+# Model checkpoints and weights
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.bin
+weights/
+MobileSAM/**/*.pt
+MobileSAM/**/*.pth
+!MobileSAM/MobileSAMv2/PromptGuidedDecoder/Prompt_guided_Mask_Decoder.pt
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+GEMINI.md
+.python-version
+
+# Virtual environments
+.venv
+
+# Folder
+.vscode
